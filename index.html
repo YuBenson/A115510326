@@ -1,138 +1,210 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="zh-Hant">
+    <head>
+        <meta charset="UTF-8" />
+        <title>遊戲人生</title>
 
-<head>
-	<meta charset="UTF-8">
-	<title>A115510326</title>
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-F3w7mX95PdgyTmZZMECAngseQB83DfGTowi0iMjiWaeVhAn4FJkqJByhZMI3AhiU"
+            crossorigin="anonymous" />
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.1.1/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-/bQdsTh/da6pkI1MST/rWKFNjaCP5gBSY4sEBT38Q/9RBh9AH40zEOg7Hlq2THRZ"
+            crossorigin="anonymous"></script>
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+        <header>
+            <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#"
+                        ><img src="pictures/logo.jpg" alt="遊戲人生 Logo" class="navbar-logo"
+                    /></a>
+                    <button
+                        class="navbar-toggler"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent"
+                        aria-controls="navbarSupportedContent"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">聯絡</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="shop.html" target="_blank" rel="noopener noreferrer">商品</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a
+                                    class="nav-link dropdown-toggle"
+                                    href="#"
+                                    id="navbarDropdown"
+                                    role="button"
+                                    data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    首頁
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                                    <li><a class="dropdown-item" href="#a1">《NO GAME NO LIFE 遊戲人生》</a></li>
+                                    <li>
+                                        <a class="dropdown-item" href="#a2">劇場版《NO GAME NO LIFE 遊戲人生 ZERO》</a>
+                                    </li>
+                                </ul>
+                            </li>
+                        </ul>
+                        <form class="d-flex">
+                            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                            <button class="btn btn-outline-success" type="submit">Search</button>
+                        </form>
+                    </div>
+                </div>
+            </nav>
+        </header>
 
-	<!-- css文件載入 -->
-	<link rel="stylesheet" href="css/bootstrap.min.css">
-	<link rel="stylesheet" href="css/style.css">
+        <div id="carouselExampleControls" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="pictures/n1.webp" class="d-block w-100" alt="..." />
+                </div>
+                <div class="carousel-item">
+                    <img src="pictures/n2.webp" class="d-block w-100" alt="..." />
+                </div>
+                <div class="carousel-item">
+                    <img src="pictures/n3.webp" class="d-block w-100" alt="..." />
+                </div>
+            </div>
+            <button
+                class="carousel-control-prev"
+                type="button"
+                data-bs-target="#carouselExampleControls"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button
+                class="carousel-control-next"
+                type="button"
+                data-bs-target="#carouselExampleControls"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
 
-</head>
+        <section class="container my-5" id="a1">
+            <div class="row align-items-center">
+                <div class="col-md-5 text-center mb-3 mb-md-0">
+                    <img src="pictures/a1.jpg" width="400" class="img-fluid rounded shadow" alt="遊戲人生主視覺" />
+                </div>
 
-<body>
-	<!-- 頁首/開始 -->
-	<header>
-		<img src="images/mw1fdg6oh7631.png" alt="banner" class="img-fluid">
-	</header>
-	<!-- 頁首/結束 -->
-	<!-- 特色/開始 -->
-	<section class="container">
-		<div class="row">
-			<div class="col-md-4 text-center">
-				<h2 class='text-danger'>人氣推薦</h2>
-				<p>完整收錄《遊戲人生》本傳與外傳系列，從空白兄妹的異世界冒險到六千年前的悲壯神話，帶領讀者一次收藏所有感動。</p>
-			</div>
-			<div class="col-md-4 text-center">
-				<h2 class="text-success">滿額優惠</h2>
-				<p>全館販售繁體中文版官方授權輕小說，品質保證、皆為全新正品。消費滿額還享有免運優惠，敬請安心選購！</p>
-			</div>
-			<div class="col-md-4 text-center">
-				<h2 class="text-warning">熱銷排行</h2>
-				<p>即時掌握榎宮祐老師的最新出版動態與人氣周邊情報，讓喜愛《遊戲人生》的你絕不錯過任何精彩續作與限定特典。</p>
-			</div>
-		</div>
-	</section>
-	<!-- 特色/結束 -->
-	<!-- 主標語/開始 -->
-	<section class="d-flex flex-column justify-content-center align-items-center bg-danger asdf p-4">
-		<h3 class="text-white" style="font-size: 28px;">NO GAME NO LIFE 遊戲人生</h3>
-		<p class="text-white" style="font-size: 18px;">榎宮祐經典神作！空白兄妹橫掃異世界的傳奇篇章，全系列繁體中文版輕小說火熱販售中。</p>
-	</section>
-	<!-- 主標語/結束 -->
-	<!-- 推薦課程/開始 -->
-	<section class="container">
-		<div class="row">
-			<!-- 標題/開始 -->
-			<div class="col-md-12">
-				<h1 class="text-success text-center">推薦書籍</h1>
-			</div>
-			<!-- 標題/結束 -->
-			<!-- 課程1/開始 -->
-			<div class="col-md-4">
-				<div>
-					<div>
-						<img src="images/Ln_cover_tw_1.webp" alt="Unity" class="img-fluid d-block w-75 m-auto">
-					</div>
-					<div>
-						<h3>NO GAME NO LIFE (1)</h3>
-					</div>
-					<div class="text-info mt-2 mb-2">系列開端，異世界序幕</div>
-					<div class="text-secondary mt-2 mb-2">
-						<span>聽說遊戲玩家兄妹要征服幻想世界？一切糾紛皆以遊戲決定的盤上世界正式揭幕！</span>
-					</div>
-					<div class="text-muted mt-2 mb-2">
-						<span>作者：榎宮祐</span>
-					</div>
-					<div class="mt-2 mb-2">
-						<h4 class="text-danger"><small class="text-dark"><s>原價 NT$ 250</s></small>NT$ 220</h4>
-					</div>
-					<div>
-						<button type="button" class="btn btn-danger btn-block btn-lg">加入購物車</button>
-					</div>
-				</div>
-			</div>
-			<!-- 課程1/結束 -->
-			<!-- 課程2/開始 -->
-			<div class="col-md-4">
-				<div>
-					<div>
-						<img src="images/Ln_cover_tw_2.webp" alt="GameSalad" class="img-fluid d-block w-75 m-auto">
-					</div>
-					<div>
-						<h3>NO GAME NO LIFE (2)</h3>
-					</div>
-					<div class="text-info mt-2 mb-2">對決東部聯合，挑戰不敗獸人</div>
-					<div class="text-secondary mt-2 mb-2">
-						<span>空白兄妹盯上獸人棲息的國家，如何破解魔法作弊手段？驚險刺激的智謀博弈展開！</span>
-					</div>
-					<div class="text-muted mt-2 mb-2">
-						<span>作者：榎宮祐 ｜ 暢銷輕小說續篇</span>
-					</div>
-					<div class="mt-2 mb-2">
-						<h4 class="text-danger"><small class="text-dark"><s>原價 NT$ 250</s></small>NT$ 220</h4>
-					</div>
-					<div>
-						<button type="button" class="btn btn-danger btn-block btn-lg">加入購物車</button>
-					</div>
-				</div>
-			</div>
-			<!-- 課程2/結束 -->
-			<!-- 課程3/開始 -->
-			<div class="col-md-4">
-				<div>
-					<div>
-						<img src="images/Ln_cover_tw_3.webp" alt="Google Web Design"
-							class="img-fluid d-block w-75 m-auto">
-					</div>
-					<div>
-						<h3>NO GAME NO LIFE (Zero)</h3>
-					</div>
-					<div class="text-info mt-2 mb-2">六千年前大戰，一切的起源傳說</div>
-					<div class="text-secondary mt-2 mb-2">
-						<span>人類與機械少女在絕望世界中的悲壯奮戰，揭開世界遊戲規則誕生背後的真相。</span>
-					</div>
-					<div class="text-muted mt-2 mb-2">
-						<span>作者：榎宮祐 ｜ 劇場版原作外傳</span>
-					</div>
-					<div class="mt-2 mb-2">
-						<h4 class="text-danger"><small class="text-dark"><s>原價 NT$ 250</s></small>NT$ 230</h4>
-					</div>
-					<div>
-						<button type="button" class="btn btn-danger btn-block btn-lg">加入購物車</button>
-					</div>
-				</div>
-			</div>
-			<!-- 課程3/結束 -->
-		</div>
-	</section>
-	<!-- 推薦課程/結束 -->
-	<!-- 頁腳/開始 -->
-	<footer>
-		<p>© 2026 A115510326</p>
-	</footer>
-	<!-- 頁腳/結束 -->
-</body>
+                <div class="col-md-7">
+                    <h1>《NO GAME NO LIFE 遊戲人生》</h1>
+                    <p>
+                        《NO GAME NO LIFE
+                        遊戲人生》講述在網路世界被奉為無敗傳說的天才玩家「空白」——空與白兄妹，現實中卻是與社會格格不入的家裡蹲。某日，他們擊敗了自稱「神」的少年特圖，隨即被召喚至異世界「迪司博德」。這個世界嚴禁一切戰爭與殺戮，從國境領土到種族存亡，世間所有紛爭皆由「遊戲」與「十條盟約」定奪。兩人在這裡遇見了先王孫女史蒂芬妮與王位競選者克拉米等人，發現人類已被逼入絕境，僅剩最後一座都市，在十六種族中排行最末、被視為最弱。空與白憑藉超凡的智謀、心理戰術以及彼此的深厚羈絆，成功贏得人類王位。他們以艾爾奇亞王國為起點，先後挑戰天翼種、獸人種等強大種族，誓言帶領人類種重回巔峰，並集齊十六種族的棋子，再度向神明發起最終對決。
+                    </p>
+                </div>
+            </div>
+        </section>
 
+        <div class="container my-4 text-center">
+            <video class="v1 w-100 rounded shadow" style="max-width: 640px" controls>
+                <source src="video/ngnl.mp4" type="video/mp4" />
+                您的瀏覽器不支援此影片播放。
+            </video>
+        </div>
+
+        <section class="races-section">
+            <h2>迪司博德：十六種族（部分位階）</h2>
+            <table class="races-table">
+                <thead>
+                    <tr>
+                        <th>位階</th>
+                        <th>種族名稱</th>
+                        <th>特徵與簡介</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>第 1 位</td>
+                        <td>神靈種（オールドデウス）</td>
+                        <td>由概念與願望誕生，大戰的掀起者（代表：特圖、帆樓）</td>
+                    </tr>
+                    <tr>
+                        <td>第 6 位</td>
+                        <td>天翼種（フリューゲル）</td>
+                        <td>戰神創造的弒神兵器，擁有極高魔法適性（代表：吉普莉爾）</td>
+                    </tr>
+                    <tr>
+                        <td>第 10 位</td>
+                        <td>機凱種（エクスマキナ）</td>
+                        <td>機械生命體，靠連結群體和複製敵方招式戰達巔峰（代表：休比）</td>
+                    </tr>
+                    <tr>
+                        <td>第 14 位</td>
+                        <td>獸人種（ワービースト）</td>
+                        <td>雖無魔法，但擁有極致的物理體能與「物理限界」能力（代表：伊綱）</td>
+                    </tr>
+                    <tr>
+                        <td>第 16 位</td>
+                        <td>人類種（イマニティ）</td>
+                        <td>最弱小、不具備魔法感應種族。種族棋子為不可或缺的「國王」</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <section class="covenants">
+            <h2>世界絕對法則：十條盟約</h2>
+            <ol>
+                <li>這個世界禁止一切的殺傷、戰爭與掠奪。</li>
+                <li>所有糾紛一律以遊戲勝負解決。</li>
+                <li>遊戲須賭上雙方判斷對等的賭注。</li>
+                <li>在不違反「第三條」的情況下，遊戲內容、賭注皆不受限制。</li>
+                <li>受挑戰的一方有權決定遊戲內容。</li>
+                <li>舉凡「向盟約宣誓」的打賭絕對要遵守。</li>
+                <li>集團間的糾紛應指定全權代理人。</li>
+                <li>遊戲當中若有不正當行為，一旦敗露視同敗北。</li>
+                <li>以神之名宣布，以上各條皆為不變的規則。</li>
+                <li>大家一起和平地玩吧！</li>
+            </ol>
+        </section>
+        <section class="container my-5" id="a2">
+            <div class="row align-items-center">
+                <div class="col-md-7 order-2 order-md-1">
+                    <h2>劇場版《NO GAME NO LIFE 遊戲人生 ZERO》</h2>
+                    <p>
+                        是本傳 6000年前
+                        的前傳故事。當時的世界尚未建立「十條盟約」，是一個充滿無休止血腥戰爭的殘酷煉獄。各個強大種族為了爭奪唯一神寶座互相殘殺，弱小的人類則毫無還手之力，面臨滅絕危機。人類領袖「里克」在探索廢墟時，遇見了因企圖理解人類「心靈」而被族群遺棄的機凱種少女「休比」。兩人從一開始的戒備，到後來的相知相惜，最後結為夫妻。為了結束這場無意義的永恆戰爭，里克與休比聯手策劃了一個驚天計謀。他們利用各族的心理與力量相互抗衡，成功引導所有大招在同一時刻爆發，藉此引出象徵絕對權力的「星杯」。雖然兩人最終付出了年輕的生命，但他們的意志成功召喚出由人類意志誕生的小神「特圖」。特圖拿到星杯成為唯一神，並降下「十條盟約」，徹底改變了這個世界的規則，這才有了後世「空白」兄妹所處的遊戲世界。
+                    </p>
+                </div>
+                <div class="col-md-5 text-center order-1 order-md-2 mb-3 mb-md-0">
+                    <img
+                        src="pictures/a2.jpg" style="max-width: 400px" class="img-fluid rounded shadow" alt="遊戲人生 ZERO 主視覺" />
+                </div>
+            </div>
+        </section>
+        <footer class="f1 bg-body-tertiary text-center py-4 mt-auto border-top">
+            <div class="container">
+                <ul class="nav justify-content-center mb-3">
+                    <li class="nav-item">
+                        <a class="nav-link px-3 text-white" href="#">首頁</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-3 text-white" href="shop.html" target="_blank" rel="noopener noreferrer">商品</a>
+                    </li>
+                </ul>
+                <p class="mb-2">
+                    參考資料 / 資料來源：
+                    <a href="https://wikipedia.org" target="_blank" rel="noopener noreferrer">[維基百科] NO GAME NO LIFE 遊戲人生</a>
+                </p>
+                <span class="text-body-secondary">&copy;A115510326</span>
+            </div>
+        </footer>
+    </body>
 </html>
