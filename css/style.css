@@ -6,12 +6,13 @@ body {
   padding: 0;
   font-family: "Microsoft JhengHei", "PingFang TC", sans-serif;
   background-color: #2b3240; /* 溫和的深灰藍色背景 */
-  color: #f1f5f9;            /* 絲綢白文字 */
-  text-align: center;        /* 讓標題與行內元素預設置中 */
+  color: #f1f5f9; /* 絲綢白文字 */
+  text-align: center; /* 讓標題與行內元素預設置中 */
 }
 
 /* 標題與上下間距微調 */
-h1, h2 {
+h1,
+h2 {
   margin-top: 40px;
   margin-bottom: 20px;
   color: #38bdf8;
@@ -27,13 +28,15 @@ p {
 }
 
 /* 內文與頁尾超連結（a 標籤）樣式，避免影響導覽列 */
-section a, footer a {
+section a,
+footer a {
   color: #38bdf8;
   text-decoration: none;
   transition: color 0.2s;
 }
 
-section a:hover, footer a:hover {
+section a:hover,
+footer a:hover {
   color: #7dd3fc;
   text-decoration: underline;
 }
@@ -70,30 +73,25 @@ nav.navbar {
   text-decoration: none;
 }
 
-
-
 #carouselExampleControls .carousel-item {
   background-color: #2b3240; /* 背景相同的深輝色 */
 }
 
 #carouselExampleControls .carousel-item img {
   width: 100%;
-  height: 90vh;        /* 高度跟著螢幕視窗自動縮放 */
-  max-height: 800px;   /* 電腦大螢幕最大高度上限 */
-  min-height: 250px;   /* 手機小螢幕最小高度下限 */
+  height: 90vh; /* 高度跟著螢幕視窗自動縮放 */
+  max-height: 800px; /* 電腦大螢幕最大高度上限 */
+  min-height: 250px; /* 手機小螢幕最小高度下限 */
   object-fit: contain; /* 關鍵：完整縮放整張圖片，絕對不裁切任何邊緣 */
 }
-
-
-
 
 /* ==========================================
    3. 多媒體元件（圖片與影片）
    ========================================== */
 video {
   display: block;
-  max-width: 90%;   /* 手機版自動縮小不破版 */
-  height: auto;     /* 維持影片原始比例 */
+  max-width: 90%; /* 手機版自動縮小不破版 */
+  height: auto; /* 維持影片原始比例 */
   margin: 25px auto;
   border-radius: 8px;
   box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
@@ -153,7 +151,7 @@ video {
   border: 1px solid #475569;
 }
 
-.races-table th, 
+.races-table th,
 .races-table td {
   border-bottom: 1px solid #475569;
   border-right: 1px solid #475569;
@@ -202,6 +200,7 @@ video {
   transition: background-color 0.2s;
 }
 
+
 /* ==========================================
    6. 頁尾（Footer）與學號完全置中
    ========================================== */
@@ -219,4 +218,11 @@ footer p {
   margin: 8px auto;
   text-align: center;
   color: #94a3b8;
+}
+.s-icon{
+  text-align: center;
+}
+.s-icon img {
+  width: 40px;
+  height: 40px;
 }
